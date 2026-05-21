@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArrivalTimePlanner } from "@/components/arrival-time-planner";
 import { GalleryCarousel } from "@/components/gallery-carousel";
 import { Reveal } from "@/components/reveal";
 
@@ -180,6 +181,11 @@ export default function Home() {
               </>
             </Reveal>
           </div>
+          <div className="container">
+            <Reveal className="hero-booking">
+              <ArrivalTimePlanner variant="light" />
+            </Reveal>
+          </div>
         </section>
 
         <section id="services">
@@ -298,10 +304,15 @@ export default function Home() {
                       <span className="location-tag">可直接导航到店</span>
                       <span className="location-tag">宠物友好到店体验</span>
                     </div>
+                    <div className="cta-actions">
+                      <a className="button button-secondary" href="tel:4008882026">
+                        电话预约
+                      </a>
+                      <a className="button button-ghost" href="#top">
+                        回到上方选时间
+                      </a>
+                    </div>
                   </div>
-                  <a className="button button-secondary" href="tel:4008882026">
-                    电话预约
-                  </a>
                 </div>
               </Reveal>
 
